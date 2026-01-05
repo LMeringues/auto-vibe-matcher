@@ -1,0 +1,8 @@
+kaggle
+torch
+torchvision
+transformers
+pillow
+chromadb
+python-dotenv
+ipykernel
